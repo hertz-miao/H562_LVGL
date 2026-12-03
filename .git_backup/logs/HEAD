@@ -1,0 +1,14 @@
+0000000000000000000000000000000000000000 5b9722ac2fec586141fdc238d793163664f38bc1 hertz-miao <78531249+hertz-miao@users.noreply.github.com> 1791705775 +0800	commit (initial): 移植正点原子 LVGL V8.2 无操作系统例程到 STM32H562 CMake 工程
+5b9722ac2fec586141fdc238d793163664f38bc1 516c27dfb6eb66373bec72454318787b146243c8 hertz-miao <78531249+hertz-miao@users.noreply.github.com> 1791705975 +0800	commit: 接入 SquareLine Studio: 新增 ui/ 目录自动编译与 ui_init() 自动切换
+516c27dfb6eb66373bec72454318787b146243c8 dcb759dbfb64b1cabeddf1a555b941e11007051f hertz-miao <78531249+hertz-miao@users.noreply.github.com> 1791717177 +0800	commit: 改用通用 UI 接入层: 支持 EEZ Studio(含 Flow/C++)与 SquareLine
+dcb759dbfb64b1cabeddf1a555b941e11007051f 34c9189b8cada2d28c9ecc33e17f707308c8c3dd hertz-miao <78531249+hertz-miao@users.noreply.github.com> 1791723597 +0800	commit: 接入 EEZ Studio 导出的 Test_demo 界面(头像+三个label)
+34c9189b8cada2d28c9ecc33e17f707308c8c3dd aa26531d3987ddf2f512869098b7ff40ebdbf330 hertz-miao <78531249+hertz-miao@users.noreply.github.com> 1791723615 +0800	commit: ui/README: 补充 EEZ Test_demo 接入说明与建议
+aa26531d3987ddf2f512869098b7ff40ebdbf330 dfe9569d5b96ecbf1aa36c86b39ab98dab22e859 hertz-miao <78531249+hertz-miao@users.noreply.github.com> 1791724048 +0800	commit: 修复头像偏蓝: RGB565 转换时 byte 位移被截断(PS 5.1 特性)
+dfe9569d5b96ecbf1aa36c86b39ab98dab22e859 36fb12eb574b01886811be85b67bcc6cf4962fbe hertz-miao <78531249+hertz-miao@users.noreply.github.com> 1796292033 +0800	commit: 替换为仿 Windows 10 UI (EEZ win10-lvgl-eez)
+36fb12eb574b01886811be85b67bcc6cf4962fbe e6b3e34dcea51ac5fc7e487f155fd3a6e2e25974 hertz-miao <78531249+hertz-miao@users.noreply.github.com> 1796293629 +0800	commit: FPS 监视器移到右上角; 桌面左下角增加 Windows 未激活水印
+e6b3e34dcea51ac5fc7e487f155fd3a6e2e25974 d8fe66ba399a20256fde4bc11c97c9419cb210b3 hertz-miao <78531249+hertz-miao@users.noreply.github.com> 1796293928 +0800	commit: 水印改到右下角并用微软雅黑烘焙为透明图片
+d8fe66ba399a20256fde4bc11c97c9419cb210b3 219f862466e6e7b9a89b5f84a5901c3aa1381311 hertz-miao <78531249+hertz-miao@users.noreply.github.com> 1796294310 +0800	commit: 清理迭代残留：精简 Core 与移植层默认注释，移除 MALLOC 模块及旧图片转换脚本
+219f862466e6e7b9a89b5f84a5901c3aa1381311 dbae49ba2c67909e7ffa785c8b69b7faa409a290 hertz-miao <78531249+hertz-miao@users.noreply.github.com> 1796294635 +0800	commit: 清除源码中的版权/作者/广告注释头，仅保留文件与功能说明
+dbae49ba2c67909e7ffa785c8b69b7faa409a290 dcbe220278f151676ca2e95907b5fd8012eaf611 hertz-miao <78531249+hertz-miao@users.noreply.github.com> 1796294740 +0800	commit: 开机画面版权文字改为 MSNMSL
+dcbe220278f151676ca2e95907b5fd8012eaf611 250c37768032a72e4cdffa24e73d73e78f155b1e hertz-miao <78531249+hertz-miao@users.noreply.github.com> 1796295696 +0800	commit: 系统信息中处理器主频显示改为 0.25GHz
+250c37768032a72e4cdffa24e73d73e78f155b1e f284e0240c6e91d8a1c144cec672bab88086d8f1 hertz-miao <78531249+hertz-miao@users.noreply.github.com> 1796297700 +0800	commit: 新增 LVGL PC 预览器(sim/): Win32 GDI 复用同一份 ui/ 与 LVGL，独立于固件构建

@@ -1,0 +1,12 @@
+
+# Please enter the commit message for your changes. Lines starting
+# with '#' will be ignored, and an empty message aborts the commit.
+#
+# On branch main
+# Changes to be committed:
+#	modified:   Core/Src/main.c
+#	new file:   README.md
+#	new file:   docs/screenshots/boot.png
+#	new file:   docs/screenshots/desktop.png
+#	new file:   docs/screenshots/login.png
+#

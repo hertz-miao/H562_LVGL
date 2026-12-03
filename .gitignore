@@ -1,0 +1,28 @@
+# ---- STM32CubeMX ----
+build
+mx.scratch
+!.settings
+
+# ---- 编译产物 ----
+*.o
+*.d
+*.elf
+*.map
+*.bin
+*.hex
+*.list
+*.su
+build/
+Debug/
+Release/
+
+# ---- 编辑器 / 工具 ----
+.clangd
+.cache/
+*.uvguix.*
+*.backup
+*~
+
+# ---- 系统 ----
+Thumbs.db
+Desktop.ini
