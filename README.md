@@ -80,9 +80,6 @@ sim/build/lvgl_sim.exe --screen desktop # 直接进桌面
 预览器复用同一份 `ui/` 和同一份 LVGL 源码，只把显示层换成 Win32 GDI 窗口、输入层换成鼠标，
 所以**布局、字体、颜色、动画与实机一致**。详见 [`sim/README.md`](sim/README.md)。
 
-### 3. 触摸校准
-
-上电时按住 KEY0（PA1）进入校准流程，校准结果存进 EEPROM。
 
 ## 性能优化
 
